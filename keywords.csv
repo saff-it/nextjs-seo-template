@@ -1,0 +1,7 @@
+Keyword,Volume,KD,Intent,SERP Features
+# Sostituisci questo file con il keyword research informazionale del tuo cliente
+# Colonne obbligatorie: Keyword, Volume, KD, Intent (Informational/Commercial), SERP Features
+# Export consigliato: Ahrefs o SEMrush, filtro Intent = Informational
+# Esempio:
+# how to fix low water pressure,1200,28,Informational,"People Also Ask,Featured Snippet"
+# why is my toilet running,2400,22,Informational,People Also Ask

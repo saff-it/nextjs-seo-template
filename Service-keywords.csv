@@ -1,0 +1,6 @@
+Database,Keyword,Seed keyword,Page,Topic,Page type,Tags,Volume,Keyword Difficulty,CPC (USD),Competitive Density,Number of Results,Intent,SERP Features,Trend,Click potential,Content references,Competitors
+# Sostituisci questo file con il keyword research commerciale (città+servizio) del tuo cliente
+# Colonne chiave per la skill /service: Keyword, Volume, KD, CPC (USD), Intent
+# Export consigliato: Ahrefs o SEMrush, filtro Intent = Commercial / Local
+# Esempio riga:
+# ,plumber prahran vic,plumbing,,,landing page,,320,18,12.50,0.45,,Commercial,"Local Pack,Map",,,,
